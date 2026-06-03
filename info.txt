@@ -6,7 +6,7 @@ Create a professional mining / metals / industrial company website inspired by m
 
 Primary domain target: `www.llmetaltech.com`
 
-Secondary domain: `www.lglmetal.com` can redirect to the primary domain.
+No secondary company-domain redirect is configured.
 
 Do not copy any exact text, images, logos, or proprietary layout from another website. Recreate the general style: large industrial hero image, strong corporate headline, simple navigation, service cards, project/capability sections, and a professional contact area.
 
