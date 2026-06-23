@@ -19,7 +19,7 @@ export function AboutSection() {
           <Reveal>
             <SectionHeading
               eyebrow="About Us"
-              title="A Montreal-Based Niche Market Supplier"
+              title="A Canada-Based Niche Market Supplier"
               description="LL Metal Tech is a specialized supplier focused on hafnium for plasma cutting electrodes, along with selected minor metals, alloys, and high-value metal materials for industrial buyers. We help customers secure hard-to-source inputs with commercial responsiveness and practical coordination."
             />
             <p className="mt-6 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg">

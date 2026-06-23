@@ -12,8 +12,7 @@ import {
 import hfImage from "@/hafnium/hf.png";
 import hfElectrodeProduction from "@/hafnium/electrode-production.png";
 import hfPrecisionInspection from "@/hafnium/precision-inspection.png";
-import hfWireCoil from "@/hafnium/wire-coil.jpg";
-import hfWireDetail from "@/hafnium/wire-detail.png";
+import hfWireVariousSizes from "@/hafnium/Hafnium wire(Various sizes).png";
 import moImage from "@/molybdenum/mo.png";
 import moBarStock from "@/molybdenum/bar-stock.jpg";
 import moCurvedStock from "@/molybdenum/curved-stock.jpg";
@@ -125,9 +124,7 @@ export const productMetals: ProductMetal[] = [
     ],
     image: hfImage,
     gallery: [
-      { title: "Hafnium Product Overview", caption: "Primary hafnium product visual for buyer review.", image: hfImage },
-      { title: "Hafnium Wire Coil", caption: "Wire-form material image from the LL Metal material file set.", image: hfWireCoil },
-      { title: "Hafnium Wire Detail", caption: "Close-up view showing wire form and surface finish.", image: hfWireDetail },
+      { title: "Hafnium Wire", caption: "Various sizes.", image: hfWireVariousSizes },
       { title: "Electrode Production", caption: "Production process view related to electrode applications.", image: hfElectrodeProduction },
       { title: "Precision Inspection", caption: "Measured component inspection during production workflow.", image: hfPrecisionInspection },
     ],
@@ -157,7 +154,6 @@ export const productMetals: ProductMetal[] = [
     ],
     image: wImage,
     gallery: [
-      { title: "Tungsten Product Overview", caption: "Primary tungsten product visual for refractory-metal discussions.", image: wImage },
       { title: "Bar Stock", caption: "Square or rectangular stock form for supply discussions.", image: wBarStock },
       { title: "Bulk Rods", caption: "Packed rod inventory prepared for industrial material handling.", image: wBulkRods },
       { title: "Rod Ends", caption: "Closer view of machined or cut rod inventory in storage.", image: wRodEnds },
@@ -190,7 +186,6 @@ export const productMetals: ProductMetal[] = [
     ],
     image: moImage,
     gallery: [
-      { title: "Molybdenum Product Overview", caption: "Primary molybdenum product visual for high-temperature applications.", image: moImage },
       { title: "Curved Stock", caption: "Processed material form shown in bundled supply condition.", image: moCurvedStock },
       { title: "Bar Stock", caption: "Stock form relevant to refractory-metal supply review.", image: moBarStock },
       { title: "Straight Rod Set", caption: "Straight stock presentation for industrial buyer review.", image: moStraightRods },
@@ -222,7 +217,6 @@ export const productMetals: ProductMetal[] = [
     ],
     image: nbImage,
     gallery: [
-      { title: "Niobium Product Overview", caption: "Primary niobium product visual for alloying and engineered material use.", image: nbImage },
       { title: "Bulk Rods", caption: "Packed rod inventory prepared for industrial material handling.", image: nbBulkRods },
       { title: "Rod Ends", caption: "Closer view of cut or machined rod inventory.", image: nbRodEnds },
       { title: "Precision Inspection", caption: "Measured component inspection during production workflow.", image: nbPrecisionInspection },

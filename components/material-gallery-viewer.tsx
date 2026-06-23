@@ -15,16 +15,16 @@ export function MaterialGalleryViewer({
 
   return (
     <div className="rounded-[1.5rem] border border-slate-200 bg-white p-4 shadow-[0_24px_60px_rgba(15,23,42,0.08)] sm:p-5">
-      <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_240px]">
+      <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_200px]">
         <div className="overflow-hidden rounded-[1.15rem] border border-slate-200 bg-[linear-gradient(180deg,#f8fafc_0%,#edf2f7_100%)]">
-          <div className="relative aspect-[16/10]">
+          <div className="relative aspect-[4/3]">
             <Image
               src={activeItem.image}
               alt={activeItem.title}
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 760px"
-              className="object-contain p-4 sm:p-6"
+              className="object-contain"
             />
           </div>
         </div>

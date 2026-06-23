@@ -1,7 +1,20 @@
+import Image from "next/image";
+
 import { Container } from "@/components/container";
 import { Reveal } from "@/components/reveal";
 import { SectionHeading } from "@/components/section-heading";
 import { qualityPillars } from "@/lib/site-data";
+import trustLogo1 from "@/logo/1.png";
+import trustLogo2 from "@/logo/2.jpg";
+import trustLogo3 from "@/logo/3.png";
+import trustLogo4 from "@/logo/4.jpg";
+
+const trustLogos = [
+  { image: trustLogo1, alt: "Trusted partner logo 1" },
+  { image: trustLogo2, alt: "Trusted partner logo 2" },
+  { image: trustLogo3, alt: "Trusted partner logo 3" },
+  { image: trustLogo4, alt: "Trusted partner logo 4" },
+];
 
 export function QualitySafetySection() {
   return (
@@ -51,6 +64,27 @@ export function QualitySafetySection() {
               performance, consumable life, alloy behavior, or downstream
               manufacturing results.
             </p>
+          </div>
+        </Reveal>
+        <Reveal delay={180}>
+          <div className="mt-6 rounded-[1.8rem] border border-slate-200 bg-[#fcfdff] px-7 py-7 shadow-[0_18px_45px_rgba(15,23,42,0.05)] sm:px-8">
+            <p className="text-xs font-semibold uppercase tracking-[0.22em] text-[var(--brand-copper)]">
+              They trust us
+            </p>
+            <div className="mt-5 grid grid-cols-2 gap-4 sm:grid-cols-4">
+              {trustLogos.map((logo) => (
+                <div
+                  key={logo.alt}
+                  className="flex h-20 items-center justify-center rounded-2xl border border-slate-200 bg-white px-4 py-3"
+                >
+                  <Image
+                    src={logo.image}
+                    alt={logo.alt}
+                    className="max-h-12 w-auto object-contain"
+                  />
+                </div>
+              ))}
+            </div>
           </div>
         </Reveal>
       </Container>
